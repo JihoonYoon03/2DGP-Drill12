@@ -188,4 +188,5 @@ class Zombie:
 
         root = Selector('Chase Boy or Wander', chase_if_stronger, wander)
 
+
         self.bt = BehaviorTree(root)
